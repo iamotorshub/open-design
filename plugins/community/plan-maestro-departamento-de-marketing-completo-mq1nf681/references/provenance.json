@@ -1,0 +1,19 @@
+{
+  "candidateId": "cc5af8d5-a1a0-4122-9367-8cc2d7b298aa",
+  "projectId": "toyota-callcenter",
+  "runId": "15af59ea-a3c7-49ba-9b3a-2a34c8bcdd07",
+  "conversationId": "98cd5f77-d9ff-4933-b7aa-0c111b9ed474",
+  "provenance": {
+    "summary": "Detected from mq1lhvb7-PLAN_MAESTRO_MARKETING_COMPLETO.md after a successful run.",
+    "detectedAt": 1780706653422
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mq1lhvb7-PLAN_MAESTRO_MARKETING_COMPLETO.md",
+      "label": "mq1lhvb7-PLAN_MAESTRO_MARKETING_COMPLETO.md",
+      "size": 12314,
+      "copied": true
+    }
+  ]
+}
